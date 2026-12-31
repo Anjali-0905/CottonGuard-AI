@@ -5,7 +5,7 @@
 From the project root:
 
 ```powershell
-cd backend
+
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt
 .\.venv\Scripts\python.exe -m uvicorn main:app --reload
 ```
